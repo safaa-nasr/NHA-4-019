@@ -1,6 +1,6 @@
 # My Contribution
 
-This was a team graduation project in the Digital Egypt Pioneers Initiative (DEPI), Round 4, Microsoft Data Engineer track, under the Ministry of ICT (repository NHA-4-019). Below is the part I worked on.
+This was a team graduation project in the Digital Egypt Pioneers Initiative (DEPI), Round 4, Microsoft Data Engineer track, under Ministry of Communications and Information Technology (repository NHA-4-019). Below is the part I worked on. (repository NHA-4-019). Below is the part I worked on.
 
 ## Data sourcing and Bronze layer
 - Researched data sources and chose the dataset together with the team (NYC flight delays).
@@ -16,7 +16,7 @@ This was a team graduation project in the Digital Egypt Pioneers Initiative (DEP
 
 Related scripts: `Scribts/02_process_flights.py`, `03_process_weather.py`, `04_process_airports.py`
 
-## Team
+
 ## Team
 The rest of the project was built by other team members:
 - Gold layer and Snowflake
